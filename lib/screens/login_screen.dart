@@ -11,6 +11,7 @@ class LoginScreen extends StatelessWidget {
   static const String routeName = '/login';
   @override
   Widget build(BuildContext context) {
+
     return SafeArea(
       child: Scaffold(
         body: Padding(
@@ -20,7 +21,7 @@ class LoginScreen extends StatelessWidget {
             children: [
               CustomSvgImage(),
               SizedBox(height: 62),
-              CustomTextField(hintText: 'Mobile Number or Email Address'),
+              CustomTextField(hintText: 'Phone Number or Email Address'),
               SizedBox(height: 24),
               CustomTextField(
                 hintText: 'Password',

@@ -16,7 +16,11 @@ class _CustomSplashScreenBodyState extends State<CustomSplashScreenBody> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(Duration(seconds: 3), () {
+    navigateToLoginScreen();
+  }
+
+  void navigateToLoginScreen() {
+     Future.delayed(Duration(seconds: 3), () {
       Navigator.pushReplacementNamed(context, LoginScreen.routeName);
     });
   }
